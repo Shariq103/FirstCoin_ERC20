@@ -12,7 +12,7 @@ test:
 deploy:
 	forge script script/DeployFirstCoin.s.sol \
 	--rpc-url $(BASE_SEPOLIA_RPC_URL) \
-	--account Hidden_key \
+	--account <your-keystore-account> \
 	--broadcast \
 	--verify \
 	-vvvv
